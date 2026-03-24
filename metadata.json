@@ -1,0 +1,7 @@
+{
+  "name": "Shopify Sell-Through Architect",
+  "description": "A comprehensive dashboard and technical roadmap for Shopify retailers to calculate and visualize Sell-Through Rates (STR) using the GraphQL Admin API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
